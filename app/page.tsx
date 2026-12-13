@@ -17,6 +17,7 @@ export default function Home() {
         <div className="nav-links">
           <a href="#system">The system</a>
           <a href="#purpose">Why it exists</a>
+          <a className="nav-docs" href="/api-docs">API docs</a>
           <a className="nav-repo" href={butterDBRepo} target="_blank" rel="noreferrer">GitHub ↗</a>
         </div>
       </nav>
@@ -67,7 +68,7 @@ export default function Home() {
         <div className="purpose-meta"><div className="meta-row"><span>created by</span><strong>Prieyan</strong></div><div className="meta-row"><span>status</span><strong><span className="status-dot" /> beta / building in public</strong></div><div className="meta-row"><span>license</span><strong>Apache-2.0</strong></div><a className="button button-dark" href={butterDBRepo} target="_blank" rel="noreferrer">Read the project <span>↗</span></a></div>
       </section>
 
-      <footer className="site-footer shell"><span>butterDB / by Prieyan</span><span>storage that stays yours.</span><a href="#hero">back to top ↑</a></footer>
+      <footer className="site-footer shell"><span>butterDB / by Prieyan</span><a href="/api-docs">API documentation ↗</a><a href="#hero">back to top ↑</a></footer>
       <DemoModal open={demoOpen} onClose={closeDemo} />
     </main>
   );
